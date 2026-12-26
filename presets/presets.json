@@ -1166,7 +1166,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -1363,7 +1363,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -1552,7 +1552,7 @@
       }
      ],
      "gain_in_db": -1,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -1733,7 +1733,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -4865,7 +4865,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -4994,7 +4994,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -5143,7 +5143,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#ff5252",
      "scenes": []
@@ -5272,7 +5272,7 @@
       }
      ],
      "gain_in_db": -3,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#8e24aa",
      "scenes": []
@@ -5409,7 +5409,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -56
         }
        ]
       }
@@ -5631,7 +5631,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -5715,7 +5715,7 @@
       }
      ],
      "gain_in_db": -7,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -5796,7 +5796,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -5897,7 +5897,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -6010,7 +6010,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -6061,8 +6061,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -6091,7 +6091,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -6142,8 +6142,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -6240,7 +6240,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#90a4ae",
      "scenes": []
@@ -6269,7 +6269,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -68
         },
         {
          "name": "hush_pct",
@@ -6324,8 +6324,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#8d6e63",
      "scenes": []
@@ -6409,7 +6409,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -6510,7 +6510,7 @@
       }
      ],
      "gain_in_db": -6,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -6539,7 +6539,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -66
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -6587,7 +6587,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -6660,7 +6660,7 @@
       }
      ],
      "gain_in_db": -1,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -6796,7 +6796,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -6925,7 +6925,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -7034,7 +7034,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -7135,7 +7135,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -7267,7 +7267,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -7396,7 +7396,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -7477,7 +7477,7 @@
       }
      ],
      "gain_in_db": -7,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -7506,7 +7506,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -63
+         "value": -61
         },
         {
          "name": "hush_pct",
@@ -7670,7 +7670,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -7723,7 +7723,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffcc80",
      "scenes": []
@@ -7796,7 +7796,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -7889,7 +7889,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -7973,7 +7973,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 8,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -8070,7 +8070,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#26c6da",
      "scenes": []
@@ -8143,7 +8143,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -8172,7 +8172,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -69
+         "value": -63
         }
        ]
       },
@@ -8384,7 +8384,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#80deea",
      "scenes": []
@@ -8509,7 +8509,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -8614,7 +8614,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -8851,7 +8851,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -8928,7 +8928,7 @@
       }
      ],
      "gain_in_db": -3,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -9005,7 +9005,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#b71c1c",
      "scenes": []
@@ -9214,7 +9214,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -9319,7 +9319,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -9416,7 +9416,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -9521,7 +9521,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -9633,7 +9633,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -9714,7 +9714,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -9791,7 +9791,7 @@
       }
      ],
      "gain_in_db": -2,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -9976,7 +9976,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -10215,7 +10215,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -10327,7 +10327,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 80,
      "color": "#4fc3f7",
      "scenes": []
@@ -10436,7 +10436,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -10517,7 +10517,7 @@
       }
      ],
      "gain_in_db": -6,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -10622,7 +10622,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -11269,7 +11269,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 6,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -11342,7 +11342,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -11415,7 +11415,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -11536,7 +11536,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -11620,7 +11620,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 6,
      "tempo_bpm": 120,
      "color": "#80deea",
      "scenes": []
@@ -11693,7 +11693,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffcc80",
      "scenes": []
@@ -11766,7 +11766,7 @@
       }
      ],
      "gain_in_db": -3,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -11975,7 +11975,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 6,
      "tempo_bpm": 120,
      "color": "#26c6da",
      "scenes": []
@@ -12068,7 +12068,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -12177,7 +12177,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#9575cd",
      "scenes": []
@@ -12250,7 +12250,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -12334,7 +12334,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -12363,7 +12363,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -56
         }
        ]
       }
@@ -12387,7 +12387,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -12464,7 +12464,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -12581,7 +12581,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -12617,7 +12617,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -12665,7 +12665,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -12694,7 +12694,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -56
         }
        ]
       }
@@ -12718,7 +12718,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -12791,7 +12791,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -12896,7 +12896,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -12980,7 +12980,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -13033,7 +13033,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -13062,7 +13062,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -56
         },
         {
          "name": "hush_pct",
@@ -13199,7 +13199,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13303,7 +13303,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -13332,7 +13332,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         }
        ]
       }
@@ -13356,7 +13356,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -13433,7 +13433,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -13550,7 +13550,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13662,7 +13662,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -13719,7 +13719,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -13796,7 +13796,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#b71c1c",
      "scenes": []
@@ -13905,7 +13905,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13996,7 +13996,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -14084,7 +14084,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#4caf50",
      "scenes": []
@@ -14192,7 +14192,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#43a047",
      "scenes": []
@@ -14320,7 +14320,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#388e3c",
      "scenes": []
@@ -14415,7 +14415,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -14503,7 +14503,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#4caf50",
      "scenes": []
@@ -14611,7 +14611,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#43a047",
      "scenes": []
@@ -14707,7 +14707,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#388e3c",
      "scenes": []
@@ -14798,7 +14798,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": 9,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -14890,7 +14890,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -14974,7 +14974,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -17801,7 +17801,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -17849,7 +17849,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ff6600",
      "scenes": []
@@ -17922,7 +17922,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff8800",
      "scenes": []
@@ -17995,7 +17995,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#cc4400",
      "scenes": []
@@ -18104,7 +18104,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ff9933",
      "scenes": []
@@ -18140,7 +18140,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -18188,7 +18188,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -6,
      "tempo_bpm": 120,
      "color": "#e53935",
      "scenes": []
@@ -18245,7 +18245,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#c62828",
      "scenes": []
@@ -18322,7 +18322,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#b71c1c",
      "scenes": []
@@ -18431,7 +18431,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -18535,7 +18535,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 7,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -18628,7 +18628,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#26c6da",
      "scenes": []
@@ -18701,7 +18701,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -18814,7 +18814,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -18850,7 +18850,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -18898,7 +18898,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 5,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -18927,7 +18927,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -56
         }
        ]
       }
@@ -19024,7 +19024,7 @@
       }
      ],
      "gain_in_db": -3,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -19145,7 +19145,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -19181,7 +19181,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -19229,7 +19229,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ff9933",
      "scenes": []
@@ -19302,7 +19302,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff6d00",
      "scenes": []
@@ -19395,7 +19395,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 70,
      "color": "#6d4c41",
      "scenes": []
@@ -19500,7 +19500,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -19536,7 +19536,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         },
         {
          "name": "release_ms",
@@ -19608,7 +19608,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -6,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -19685,7 +19685,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#b71c1c",
      "scenes": []
@@ -19814,7 +19814,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -19903,7 +19903,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#80deea",
      "scenes": []
@@ -19939,7 +19939,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         }
        ]
       }
@@ -19963,7 +19963,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -20020,7 +20020,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -20097,7 +20097,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#c62828",
      "scenes": []
@@ -20206,7 +20206,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -20301,7 +20301,7 @@
       }
      ],
      "gain_in_db": -1,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#66bb6a",
      "scenes": []
@@ -20412,7 +20412,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#6d4c41",
      "scenes": []
@@ -20524,7 +20524,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#424242",
      "scenes": []
@@ -20664,7 +20664,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#a1887f",
      "scenes": []
@@ -20748,7 +20748,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 6,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -20805,7 +20805,7 @@
       }
      ],
      "gain_in_db": -7,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -20882,7 +20882,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -20983,7 +20983,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -21071,7 +21071,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -21172,7 +21172,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -21265,7 +21265,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -21394,7 +21394,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -6,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -21430,7 +21430,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -72
+         "value": -66
         }
        ]
       }
@@ -21487,7 +21487,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -68
+         "value": -66
         },
         {
          "name": "hush_pct",
@@ -21519,7 +21519,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -21600,7 +21600,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -21629,7 +21629,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -68
+         "value": -66
         },
         {
          "name": "hush_pct",
@@ -21705,7 +21705,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -21741,7 +21741,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -71
+         "value": -65
         }
        ]
       }
@@ -21765,7 +21765,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -21794,7 +21794,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -56
         },
         {
          "name": "hush_pct",
@@ -21826,7 +21826,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -21907,7 +21907,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -21936,7 +21936,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -63
+         "value": -61
         },
         {
          "name": "hush_pct",
@@ -22036,7 +22036,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -22067,8 +22067,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -22097,7 +22097,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -22148,8 +22148,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -22178,7 +22178,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -64
         },
         {
          "name": "hush_pct",
@@ -22225,8 +22225,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -22255,7 +22255,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -62
+         "value": -68
         },
         {
          "name": "hush_pct",
@@ -22314,8 +22314,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -22383,7 +22383,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -22412,7 +22412,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -60
+         "value": -66
         },
         {
          "name": "hush_pct",
@@ -22443,8 +22443,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ffca28",
      "scenes": []
@@ -22473,7 +22473,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -58
+         "value": -63
         },
         {
          "name": "hush_pct",
@@ -22532,8 +22532,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -15,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -22562,7 +22562,7 @@
        "params": [
         {
          "name": "umbral_db",
-         "value": -64
+         "value": -70
         },
         {
          "name": "hush_pct",
@@ -22625,8 +22625,8 @@
        ]
       }
      ],
-     "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_in_db": -16,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -22714,7 +22714,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -22896,7 +22896,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -23017,7 +23017,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -6,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -23177,7 +23177,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": [
@@ -23316,7 +23316,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ffb74d",
      "scenes": []
@@ -23409,7 +23409,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -23705,7 +23705,7 @@
       }
      ],
      "gain_in_db": -7,
-     "gain_out_db": 0,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ff5252",
      "scenes": []
@@ -23785,7 +23785,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff6d00",
      "scenes": []
@@ -23910,7 +23910,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 140,
      "color": "#d32f2f",
      "scenes": [
@@ -24053,7 +24053,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#8e24aa",
      "scenes": []
@@ -24179,7 +24179,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#8d6e63",
      "scenes": []
@@ -24311,7 +24311,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#5e35b1",
      "scenes": []
@@ -24459,7 +24459,7 @@
       }
      ],
      "gain_in_db": -8,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#6d4c41",
      "scenes": [
@@ -24611,7 +24611,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 2,
      "tempo_bpm": 120,
      "color": "#a1887f",
      "scenes": []
