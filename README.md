@@ -58,17 +58,15 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.27.0
+## ✨ Lo nuevo · v1.28.0
 
-**La app completa, ahora también en inglés.**
-
-- **Español o inglés**: te lo pregunta la primera vez y lo cambias abajo en el Menú.
-- **84 presets nuevos en línea**, ordenados por grupo, estilo, guitarra, bajo, acústica y ampli.
-- **Muchos pedales en paralelo**: la señal se divide antes y después del ampli.
-- **Presets más exactos**: el volumen de los AMP EXTRA se corrigió midiendo los archivos reales de cada ampli.
-- **Mejores instrucciones para la IA**: recetas medidas, menos saturación y una revisión final antes de responder.
-- **«Importar archivos…»**: todos tus amplis y gabinetes en un solo ZIP.
-- **Actualización obligatoria**: la app la pide al abrir y se instala sola.
+- **AMP EXTRA a volumen parejo**: cada ampli se midió con sus archivos reales y los presets de un banco ya no saltan de volumen.
+- **Pantallas más claras**: metrónomo, afinador, setlists, copias y «Capturas e IR», en el teléfono y en el computador.
+- **Nada se pierde al cerrar**: tus cambios sin guardar siguen ahí al volver (firmware original).
+- **Funciona con internet lento**: las actualizaciones muestran el avance y siguen donde se cortaron.
+- **Todo con el teclado** en el computador.
+- **Correcciones de seguridad** y de errores.
+- **Actualización opcional**: la app te la ofrece al abrir.
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
 

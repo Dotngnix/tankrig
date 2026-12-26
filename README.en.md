@@ -58,15 +58,15 @@ screen:
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
 > it at the bottom of the Menu. The demo video is in Spanish.
 
-## ✨ What's new · v1.27.0
+## ✨ What's new · v1.28.0
 
-- **The whole app in English**: windows, help, guides, preset names and descriptions, and the AI instructions.
-- **84 new online presets**, sorted by band, style, guitar, bass, acoustic and amp.
-- **Many pedals in parallel**: the signal splits before and after the amp.
-- **More accurate presets**: AMP EXTRA volumes were corrected by measuring each amp's real files.
-- **Better AI instructions**: measured recipes, less saturation and a final check before answering.
-- **"Import files…"**: all your amps and cabinets in a single ZIP.
-- **Mandatory update**: the app asks for it when it opens and installs it by itself.
+- **AMP EXTRA at an even volume**: each amp was measured with its real files, so the presets of a bank no longer jump in volume.
+- **Clearer screens**: metronome, tuner, setlists, backups and captures, on the phone and the computer.
+- **Nothing is lost when you close**: your unsaved changes are still there when you come back (original firmware).
+- **Works with slow internet**: updates show their progress and resume where they stopped.
+- **Everything from the keyboard** on the computer.
+- **Security** and bug fixes.
+- **Optional update**: the app offers it when it opens.
 
 ![Metronome, tuner and Create with AI](img/en/desktop-tools.png)
 
