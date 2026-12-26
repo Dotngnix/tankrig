@@ -986,7 +986,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 6,
+     "gain_out_db": 7,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -1552,7 +1552,7 @@
       }
      ],
      "gain_in_db": -1,
-     "gain_out_db": 3,
+     "gain_out_db": 4,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -2347,7 +2347,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 2,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -4142,7 +4142,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 5,
+     "gain_out_db": 6,
      "tempo_bpm": 120,
      "color": "#ec407a",
      "scenes": []
@@ -5143,7 +5143,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": 2,
+     "gain_out_db": 3,
      "tempo_bpm": 120,
      "color": "#ff5252",
      "scenes": []
@@ -5631,7 +5631,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -7586,7 +7586,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -7889,7 +7889,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -5,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -8248,7 +8248,7 @@
       }
      ],
      "gain_in_db": -7,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -9126,7 +9126,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -9521,7 +9521,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -5,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#4fc3f7",
      "scenes": []
@@ -9892,7 +9892,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -10215,7 +10215,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -4,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -11185,7 +11185,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 10,
+     "gain_out_db": 11,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -11536,7 +11536,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -11875,7 +11875,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -12581,7 +12581,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -2,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -12896,7 +12896,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13199,7 +13199,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -5,
+     "gain_out_db": -4,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13550,7 +13550,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -3,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -13905,7 +13905,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -2,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -14320,7 +14320,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -2,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#388e3c",
      "scenes": []
@@ -18104,7 +18104,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -3,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ff9933",
      "scenes": []
@@ -18431,7 +18431,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -3,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ef5350",
      "scenes": []
@@ -18814,7 +18814,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -4,
+     "gain_out_db": -3,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -19145,7 +19145,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -19500,7 +19500,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -2,
+     "gain_out_db": -1,
      "tempo_bpm": 120,
      "color": "#ff7043",
      "scenes": []
@@ -19814,7 +19814,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -3,
+     "gain_out_db": -2,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -20206,7 +20206,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -20983,7 +20983,7 @@
       }
      ],
      "gain_in_db": -4,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -21705,7 +21705,7 @@
       }
      ],
      "gain_in_db": -10,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -22000,7 +22000,7 @@
       }
      ],
      "gain_in_db": -5,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -22315,7 +22315,7 @@
       }
      ],
      "gain_in_db": -16,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -22626,7 +22626,7 @@
       }
      ],
      "gain_in_db": -16,
-     "gain_out_db": -1,
+     "gain_out_db": 0,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -23017,7 +23017,7 @@
       }
      ],
      "gain_in_db": 0,
-     "gain_out_db": -6,
+     "gain_out_db": -5,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": []
@@ -23113,7 +23113,7 @@
         },
         {
          "name": "nivel_db",
-         "value": -3
+         "value": -2
         }
        ]
       }
@@ -23546,7 +23546,7 @@
       }
      ],
      "gain_in_db": -9,
-     "gain_out_db": 0,
+     "gain_out_db": 1,
      "tempo_bpm": 120,
      "color": "#ab47bc",
      "scenes": [
