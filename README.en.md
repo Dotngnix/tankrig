@@ -58,7 +58,7 @@ screen:
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
 > it at the bottom of the Menu. The demo video is in Spanish.
 
-## ✨ What's new · v1.29.0
+## ✨ What's new · v1.29.1
 
 - **Redrawn pedals**: each effect has its own shape, and its knobs show the real value.
 - **See the pedals before loading**: the libraries show the chain of each preset in small.
@@ -67,6 +67,7 @@ screen:
 - **Favourite presets** one by one, together at the top of the library.
 - **Light theme on Android**, besides the dark one.
 - **Fixed**: the AI's scenes did not always replace the bank.
+- **UltraRig with room to spare**: every preset is estimated to fit on the pedal, even if you lower the tempo live.
 - **Optional update**: the app offers it when it opens.
 
 ![Metronome, tuner and Create with AI](img/en/desktop-tools.png)

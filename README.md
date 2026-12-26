@@ -58,7 +58,7 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.29.0
+## ✨ Lo nuevo · v1.29.1
 
 - **Pedales redibujados**: cada efecto con su forma, y sus perillas muestran el valor real.
 - **Ves los pedales antes de cargar**: las bibliotecas muestran la cadena de cada preset en miniatura.
@@ -67,6 +67,7 @@ una pantalla completa para ella:
 - **Presets favoritos** uno por uno, juntos al principio de la biblioteca.
 - **Tema claro en Android**, además del oscuro.
 - **Corregido**: las escenas de la IA no siempre reemplazaban el banco.
+- **UltraRig con margen**: todos los presets caben en la pedalera según la estimación, también si bajas el tempo en vivo.
 - **Actualización opcional**: la app te la ofrece al abrir.
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
