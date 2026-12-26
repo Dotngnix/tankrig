@@ -58,16 +58,15 @@ screen:
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
 > it at the bottom of the Menu. The demo video is in Spanish.
 
-## ✨ What's new · v1.28.1
+## ✨ What's new · v1.29.0
 
-- **More even UltraRig**: band presets no longer jump in volume and solos stand out.
-- **Amp notice**: if your UltraRig pedal lacks the AMP EXTRA amps, the app helps you get them.
-- **AMP EXTRA at an even volume**: each amp was measured with its real files, so the presets of a bank no longer jump in volume.
-- **Clearer screens**: metronome, tuner, setlists, backups and captures, on the phone and the computer.
-- **Nothing is lost when you close**: your unsaved changes are still there when you come back (original firmware).
-- **Works with slow internet**: updates show their progress and resume where they stopped.
-- **Everything from the keyboard** on the computer.
-- **Security** and bug fixes.
+- **Redrawn pedals**: each effect has its own shape, and its knobs show the real value.
+- **See the pedals before loading**: the libraries show the chain of each preset in small.
+- **4 AI presets straight to a bank** of your UltraRig pedal.
+- **Clearer captures page**: a picture for each amp and cabinet, how it sounds and its author.
+- **Favourite presets** one by one, together at the top of the library.
+- **Light theme on Android**, besides the dark one.
+- **Fixed**: the AI's scenes did not always replace the bank.
 - **Optional update**: the app offers it when it opens.
 
 ![Metronome, tuner and Create with AI](img/en/desktop-tools.png)

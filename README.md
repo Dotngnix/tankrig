@@ -58,16 +58,15 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.28.1
+## ✨ Lo nuevo · v1.29.0
 
-- **UltraRig más parejo**: los presets de bandas ya no saltan de volumen y los solos destacan.
-- **Aviso de amplis**: si a tu pedalera con UltraRig le faltan los de AMP EXTRA, la app te ayuda a conseguirlos.
-- **AMP EXTRA a volumen parejo**: cada ampli se midió con sus archivos reales y los presets de un banco ya no saltan de volumen.
-- **Pantallas más claras**: metrónomo, afinador, setlists, copias y «Capturas e IR», en el teléfono y en el computador.
-- **Nada se pierde al cerrar**: tus cambios sin guardar siguen ahí al volver (firmware original).
-- **Funciona con internet lento**: las actualizaciones muestran el avance y siguen donde se cortaron.
-- **Todo con el teclado** en el computador.
-- **Correcciones de seguridad** y de errores.
+- **Pedales redibujados**: cada efecto con su forma, y sus perillas muestran el valor real.
+- **Ves los pedales antes de cargar**: las bibliotecas muestran la cadena de cada preset en miniatura.
+- **4 presets con IA directo a un banco** de tu pedalera con UltraRig.
+- **«Capturas e IR» más clara**: un dibujo por ampli y gabinete, cómo suena y su autor.
+- **Presets favoritos** uno por uno, juntos al principio de la biblioteca.
+- **Tema claro en Android**, además del oscuro.
+- **Corregido**: las escenas de la IA no siempre reemplazaban el banco.
 - **Actualización opcional**: la app te la ofrece al abrir.
 
 ![Metrónomo, afinador y Crear con IA](img/desktop-tools.png)
