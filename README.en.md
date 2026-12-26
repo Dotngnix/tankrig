@@ -58,8 +58,10 @@ screen:
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
 > it at the bottom of the Menu. The demo video is in Spanish.
 
-## ✨ What's new · v1.28.0
+## ✨ What's new · v1.28.1
 
+- **More even UltraRig**: band presets no longer jump in volume and solos stand out.
+- **Amp notice**: if your UltraRig pedal lacks the AMP EXTRA amps, the app helps you get them.
 - **AMP EXTRA at an even volume**: each amp was measured with its real files, so the presets of a bank no longer jump in volume.
 - **Clearer screens**: metronome, tuner, setlists, backups and captures, on the phone and the computer.
 - **Nothing is lost when you close**: your unsaved changes are still there when you come back (original firmware).

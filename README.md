@@ -58,8 +58,10 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.28.0
+## ✨ Lo nuevo · v1.28.1
 
+- **UltraRig más parejo**: los presets de bandas ya no saltan de volumen y los solos destacan.
+- **Aviso de amplis**: si a tu pedalera con UltraRig le faltan los de AMP EXTRA, la app te ayuda a conseguirlos.
 - **AMP EXTRA a volumen parejo**: cada ampli se midió con sus archivos reales y los presets de un banco ya no saltan de volumen.
 - **Pantallas más claras**: metrónomo, afinador, setlists, copias y «Capturas e IR», en el teléfono y en el computador.
 - **Nada se pierde al cerrar**: tus cambios sin guardar siguen ahí al volver (firmware original).
