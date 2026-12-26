@@ -19,7 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.28.1 | Soportada (última) |
+| 1.29.0 | Soportada (última) |
+| 1.28.1 | Soportada |
 | 1.28.0 | Soportada |
 | 1.27.0 | Soportada; versión mínima obligatoria |
 | 1.21.0 – 1.26.0 | Bloqueadas hasta actualizar (1.27.0 obligatoria: decisión del proyecto para reunir a todos en la versión con inglés y presets corregidos; no corrige vulnerabilidades) |
