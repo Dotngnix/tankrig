@@ -19,7 +19,8 @@ de comandos (`tankg list`, etc.) no se bloquea.
 
 | Versión | Estado |
 |---|---|
-| 1.27.0 | Soportada (última) y versión mínima obligatoria |
+| 1.28.0 | Soportada (última) |
+| 1.27.0 | Soportada; versión mínima obligatoria |
 | 1.21.0 – 1.26.0 | Bloqueadas hasta actualizar (1.27.0 obligatoria: decisión del proyecto para reunir a todos en la versión con inglés y presets corregidos; no corrige vulnerabilidades) |
 | 1.11.1 – 1.20.1 | Bloqueadas hasta actualizar (1.21.0 obligatoria: corrige recomendaciones de capturas e IR con enlaces que no existían o llevaban a otra página; 1.19.1: revisión del 2026-12-20) |
 | ≤ 1.10.2 | Sin soporte: actualizar a mano a la 1.11.0 (estas versiones no conocen el bloqueo) |
@@ -30,6 +31,23 @@ Escribe en privado a **camiloferrei9@gmail.com** con el asunto «Seguridad Tank-
 la plataforma y los pasos para reproducirla. Por favor, no abras un issue público. Respuesta inicial:
 7 días como máximo. El arreglo sale como actualización obligatoria cuando el riesgo lo justifica, y la
 vulnerabilidad se publica en este archivo y en las notas del release (ISO/IEC 29147).
+
+## Revisión del 2026-12-26 (corregido en 1.28.0)
+
+Revisión de lo agregado desde la anterior (capturas e IR, TONE3000, importar ZIP, nube de UltraRig, textos en inglés,
+descargas que se reanudan). Nada crítico ni explotado que se sepa: no hace falta que la actualización sea obligatoria.
+
+- **1. El permiso de Google Drive podía seguir una redirección (Baja, escritorio).** Si Google respondiera con una
+  redirección a otro sitio, la app le habría enviado también el permiso. Ahora las peticiones de la nube pasan por
+  `tankg/net.py`: https en cada salto, el permiso solo al sitio original y respuestas de 32 MB como máximo.
+- **2. La clave de IA podía seguir una redirección (Baja, Android).** El puente nativo ya no sigue redirecciones al
+  enviar datos (`httpRequest`), igual que el escritorio desde la 1.11.0.
+- **3. ZIP dañado o con demasiados archivos al importar amplis (Baja).** Uno dañado podía provocar un error no controlado
+  y uno enorme, llenar la memoria. Ahora se avisa y se leen 200 archivos como máximo (`captures.py`, `js/zip.js`).
+- **4. Nombres de archivos y puertos mostrados como HTML en avisos del escritorio (Baja).** Ahora se escapan.
+
+También se revisaron, sin hallazgos: los textos que Android inserta como HTML, el receptor de TONE3000 en `127.0.0.1`,
+la descarga que se reanuda (se comprueba con SHA-256 al terminar) y que no haya claves en el repositorio.
 
 ## Revisión del 2026-12-20 (corregido en 1.19.1, actualización obligatoria)
 
