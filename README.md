@@ -58,8 +58,9 @@ una pantalla completa para ella:
 </tr>
 </table>
 
-## ✨ Lo nuevo · v1.29.1
+## ✨ Lo nuevo · v1.29.2
 
+- **Linux con UltraRig**: los paquetes `.deb` y de Arch dan el permiso para usar la pedalera por USB.
 - **Pedales redibujados**: cada efecto con su forma, y sus perillas muestran el valor real.
 - **Ves los pedales antes de cargar**: las bibliotecas muestran la cadena de cada preset en miniatura.
 - **4 presets con IA directo a un banco** de tu pedalera con UltraRig.

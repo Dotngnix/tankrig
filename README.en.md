@@ -58,8 +58,9 @@ screen:
 > The app is fully available in **English**: it asks for the language the first time you open it, and you can change
 > it at the bottom of the Menu. The demo video is in Spanish.
 
-## ✨ What's new · v1.29.1
+## ✨ What's new · v1.29.2
 
+- **Linux with UltraRig**: the `.deb` and Arch packages give the permission to use the pedal over USB.
 - **Redrawn pedals**: each effect has its own shape, and its knobs show the real value.
 - **See the pedals before loading**: the libraries show the chain of each preset in small.
 - **4 AI presets straight to a bank** of your UltraRig pedal.
